@@ -1,0 +1,363 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+<link rel="stylesheet" href="style.css">
+header {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+#cookie-banner {
+    position: fixed;
+    bottom: -200px; /* Startposition außerhalb des Bildschirms */
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    z-index: 1000;
+    transition: bottom 0.5s ease-in-out; /* Animation */
+}
+
+#cookie-banner.active {
+    bottom: 0; /* Banner fährt nach oben */
+}
+
+.cookie-content {
+    position: relative;
+    padding: 20px;
+    text-align: center;
+}
+
+.cookie-buttons {
+    margin-top: 10px;
+}
+
+.cookie-buttons button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cookie-buttons button.accept-required {
+    background-color: #ffc107;
+}
+
+.cookie-buttons button:hover {
+    opacity: 0.9;
+}
+
+.close-banner {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
+
+.close-banner:hover {
+    color: #ccc;
+}
+
+
+#features {
+    display: flex;
+    align-items: center; 
+    gap: 80px; 
+    margin-top: 40px;
+  
+}
+
+.features-content {
+    flex: 2; 
+  font-size: 1.2em;
+}
+
+.features-image {
+    flex: 1; 
+    text-align: center;
+}
+
+.features-image img {
+    max-width: 100%; 
+    height: auto;
+  padding-right: 10px;
+}
+
+
+#blog article {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+
+.user-bild {
+    width: 80px; 
+    height: 80px;
+    border-radius: 50%; 
+    margin-right: 20px; 
+    object-fit: cover;
+}
+
+
+#blog article p {
+    font-size: 1.1em;
+    color: #555555;
+    margin: 0;
+}
+
+#blog article strong {
+    font-size: 1.2em;
+    color: #333333;
+}
+
+nav ul {
+    list-style-type: none; 
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0 15px; 
+}
+
+nav ul li a {
+    color: #000000; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+nav ul li a:hover {
+    color: #555555; 
+}
+
+
+.buy-button {
+    display: block;
+    margin: 20px auto; 
+    padding: 10px 20px; 
+    font-size: 1.2em; 
+    font-weight: bold;
+    background-color: red; 
+    color: white;
+    border: none;
+    border-radius: 5px; 
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: darkred; 
+}
+
+section {
+    margin: 40px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.hauptbild-wrapper {
+    position: relative;
+    text-align: center;
+  margin: 0 auto;
+}
+
+.sticker {
+    position: absolute;
+    top: 600px; 
+    left: 1100px; 
+    background-color: red; 
+    color: white;
+    padding: 50px;
+    font-size: 4em;
+    font-weight: bold;
+    border-radius: 50%;
+    text-align: center;
+    width: 80px; 
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+#hauptbild {
+    width: 800px; 
+    height: auto; 
+    display: block;
+    margin: 0 auto;
+  padding-right: 20px;
+}
+
+#hero {
+    background: linear-gradient(135deg, #e0e0e0, #c0c0c0);
+    color: #333333;
+    padding: 50px 15px;
+    text-align: center;
+    background-size: cover;
+}
+#hero-video {
+    position: relative;
+    width: 80%;
+    height: 80%;
+    overflow: hidden;
+    background-color: white; 
+  margin-left: 120px
+}
+
+#hero-video video {
+    width: 100%;
+    height: 100%;
+    display: block; 
+  object-fit: cover; }
+
+button {
+    padding: 15px 30px;
+    font-size: 19px;
+    color: white;
+    background-color: #A9A9A9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.contact-section {
+    background-color: #f9f9f9; 
+    padding: 40px 20px; 
+    text-align: center; 
+    border-top: 2px solid #ddd; 
+}
+
+.contact-section h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-section p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.contact-section a {
+    color: #007bff; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-section a:hover {
+    text-decoration: underline; 
+}
+
+
+
+
+#blog {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; 
+}
+
+
+.blog-post {
+    display: flex;
+    align-items: flex-start; 
+    gap: 20px; 
+}
+
+
+.blog-post.reverse {
+    flex-direction: row-reverse; 
+}
+
+
+.blog-image {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-content {
+    flex: 1; 
+  font-size: 23px;
+  padding: 30px
+}
+
+/* Blog Titel */
+.blog-title {
+    text-align: center;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 2em;
+    color: #556633;
+    margin-top: 0; 
+}
+
+/* Blog Text */
+.blog-content p {
+    font-family: 'Roboto', sans-serif;
+    color: #555555;
+    line-height: 1.5; 
+}
+.blog-header {
+    background-color: #f4f4f4; 
+    padding: 20px; 
+    margin: 30px; 
+    text-align: center; 
+    border: 2px solid #dddddd; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-header h1 {
+    font-family:'Montserrat', sans-serif;
+    font-size: 3em;
+    color: #333333;
+    margin: 0;
+}
+
+
+
+#anleitung h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 10px; /
+}
+
+
+#anleitung p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.8; 
+    margin-top: 5px; 
+}
